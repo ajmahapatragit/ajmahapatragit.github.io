@@ -1,7 +1,7 @@
-body { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; background: #fff; color: #1a1a1a; font: 1.0625rem/1.6 Charter, "Bitstream Charter", Georgia, serif; }
-h1 { font-size: 1.75rem; line-height: 1.2; font-weight: 600; margin: 0 0 .25rem; }
-h2 { font-size: 1.25rem; line-height: 1.35; font-weight: 600; margin: 0 0 .5rem; }
-h3 { font-size: 1.0625rem; line-height: 1.45; font-weight: 600; margin: 0; }
+body { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; background: #fff; color: #1a1a1a; font: 1.125rem/1.55 Newsreader, Georgia, serif; }
+h1 { font-size: 1.75rem; line-height: 1.2; font-weight: 500; margin: 0 0 .25rem; }
+h2 { font-size: 1.25rem; line-height: 1.35; font-weight: 500; margin: 0 0 .5rem; }
+h3 { font-size: 1.0625rem; line-height: 1.45; font-weight: 500; margin: 0; }
 p { margin: 0 0 1rem; }
 a { color: #036; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
@@ -19,7 +19,7 @@ article { margin-bottom: 1.8rem; }
 .posts li { display: flex; justify-content: space-between; gap: 1.5rem; padding: .45rem 0; }
 .posts time { color: #595959; font-size: .95rem; white-space: nowrap; }
 @media (max-width: 34rem) { .menu { gap: 0 1.1rem; } .menu a { font-size: 1rem; } }
-h4 { font-size: .95rem; font-weight: 600; margin: 1rem 0 .15rem; }
+h4 { font-size: .95rem; font-weight: 500; margin: 1rem 0 .15rem; }
 .talks { font-size: .95rem; }
 .talks li { padding: .1rem 0; }
 article + article { border-top: 1px solid #ddd; padding-top: 1.8rem; }
@@ -32,5 +32,26 @@ article h2 { font-size: 1.45rem; line-height: 1.25; margin-bottom: .6rem; }
 .top .meta { margin: 0 0 .35rem; }
 .top .links { margin: 0; gap: 0 1.1rem; font-size: .95rem; }
 .top .links a { padding: .25rem 0; }
-.home { font-size: 1rem; }
+.home { font-size: 1.08rem; }
 @media (max-width: 34rem) { .top { gap: 1rem; } .top img { width: 7rem; height: 7rem; } .top .name { font-size: 1.25rem; } .top .meta { font-size: .88rem; line-height: 1.4; } .top .links { gap: 0 .8rem; font-size: .88rem; } }
+.spend { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid #e3e3e3; }
+.spend h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.spend .now { margin: 0 0 .4rem; color: #595959; }
+.spend .now b { color: #036; font-size: 1.5rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+#chart { -webkit-user-select: none; user-select: none; display: block; width: 100%; height: 190px; touch-action: pan-y; cursor: ew-resize; }
+#chart text { font-size: 11px; fill: #595959; }
+#chart polyline { fill: none; stroke-linejoin: round; }
+.grid { stroke: #ececec; } .ghost { stroke: #d5dae1; stroke-width: 1; } .line { stroke: #036; stroke-width: 1.75; } .area { fill: #036; opacity: .07; } .dot { fill: #036; stroke: #fff; stroke-width: 1.5; }
+.mark { stroke: #b5b5b5; stroke-dasharray: 3 3; opacity: 0; transition: opacity .4s; } .mark.on { opacity: 1; }
+.slide { display: flex; align-items: center; margin-top: .2rem; }
+.slide button { width: 34px; height: 44px; border: 0; padding: 0; background: none; color: #036; font: 12px/1 system-ui, sans-serif; text-align: left; cursor: pointer; }
+#slider { flex: 1; min-width: 0; height: 44px; margin: 0 4px 0 -8px; accent-color: #036; cursor: pointer; }
+.spend .note { margin: 0 0 .5rem; color: #595959; font-size: .88rem; }
+.top .name { font-weight: 400; font-size: 1.78rem; letter-spacing: -.01em; line-height: 1.1; margin-bottom: .3rem; }
+.spend h2 { font-weight: 400; font-size: 1.32rem; line-height: 1.2; }
+.spend .now b { font-weight: 400; font-size: 1.72rem; }
+strong, b { font-weight: 600; }
+p, .talks li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 7 3 3; }
+.top p, .now { text-align: left; -webkit-hyphens: none; hyphens: none; }
+@media (max-width: 34rem) { .top .name { font-size: 1.42rem; } .spend h2 { font-size: 1.22rem; } }
+@media (max-width: 34rem) { .top .links { gap: 0 .62rem; font-size: .9rem; } .top { gap: .85rem; } .top img { width: 6.3rem; height: 6.3rem; } .posts p, .meta { text-align: left; } }

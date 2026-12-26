@@ -6,10 +6,11 @@
 <title>Atma Jyoti Mahapatra</title>
 <meta name="description" content="Atma Jyoti Mahapatra, final-year Ph.D. candidate in Economics at the University of Groningen. Trade policy, lobbying and digital trade.">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="migus.css">
-<script src="map.js" defer></script>
-<script src="migus.js" defer></script>
+<script src="spend.js" defer></script>
 </head>
 <body class="home">
 <nav class="menu" aria-label="Pages">
@@ -35,13 +36,14 @@
   <p>Welcome to my page. I am a final-year Ph.D. candidate at the University of Groningen. I study the political economy of trade policy: who lobbies on trade agreements, and how far they shape the outcome. I am also interested in digital trade provisions.</p>
   <p>If you want to talk about lobbying, trade policy or digital trade, or just want to reach out, you can do so at the links above.</p>
   <p>Here from my PEIO poster? Read about <a href="research.html">Who Lobbies on U.S. Free Trade Agreements, and How Much?</a></p>
-  <section class="opening">
-    <h2>Who lobbies on America’s free trade agreements?</h2>
-    <a class="stage" href="data.html" aria-label="Open the full MIGUS figure">
-      <canvas id="scene" data-mini role="img" aria-label="Two figures made of dots sit across a table in front of a world map centred on the United States. Lines run from one example interest group at a time to the government agencies it lobbied."></canvas>
-    </a>
-    <p id="status"></p>
-    <p class="opening-links"><strong>Illustrative mock data</strong><a href="data.html">Explore the full figure</a><button type="button" id="pause">Pause</button></p>
+  <section class="spend">
+    <h2>How much is spent on lobbying on U.S. free trade agreements?</h2>
+    <p class="now" aria-hidden="true"><b id="amount"></b> <span id="year"></span></p>
+    <svg id="chart" role="img" aria-label="Line chart of lobbying spending on U.S. free trade agreements by year, 2000 to mid-2025. Spending rises to peaks in 2008, 2011, 2016 and 2019, then falls."></svg>
+    <div class="slide"><button type="button" id="play" aria-label="Pause">❚❚</button><input type="range" id="slider" min="2000" max="2025" step="1" value="2025" aria-label="Year"></div>
+    <p class="note" id="event"></p>
+    <p class="note">Millions of real 2015 dollars per year; $1.9 billion in total from 2000 to mid-2025. Source: <a href="research.html">Mahapatra, Kohl and Wiese</a>.</p>
+    <p><a href="data.html">See who lobbies whom</a></p>
   </section>
 </main>
 </body>
