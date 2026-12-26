@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and Code – Atma Jyoti Mahapatra</title>
+<meta name="description" content="MIGUS: mapping interest groups in U.S. free trade agreements. Illustrative mock data.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="migus.css">
+<script src="map.js" defer></script>
+<script src="migus.js" defer></script>
+</head>
+<body>
+<nav class="menu" aria-label="Pages">
+  <a href="./">Home</a>
+  <a href="research.html">Research</a>
+  <a href="data.html" aria-current="page">Data and Code</a>
+  <a href="writing.html">Writing</a>
+</nav>
+<main>
+  <h1>Data and Code</h1>
+  <h2>MIGUS: Mapping Interest Groups in U.S. Free Trade Agreements</h2>
+  <p>Who lobbies whom in the U.S. government, on which trade agreement, and for how much.</p>
+  <p class="mock"><strong>Illustrative mock data.</strong> This shows what the dataset can do. None of the names or figures are real.</p>
+  <div class="wide">
+    <div class="tour" id="tour">
+      <p class="meta" id="tour-count"></p>
+      <h3 id="tour-title"></h3>
+      <p id="tour-text" aria-live="polite"></p>
+      <div><button type="button" id="back">Back</button><button type="button" id="next" class="go">Next</button><button type="button" id="skip">Explore on your own</button></div>
+    </div>
+    <div class="controls" hidden>
+      <label for="fta">Agreement</label>
+      <select id="fta"><option value="">All agreements</option></select>
+      <button type="button" id="sort">Break figures into groups</button>
+      <button type="button" id="another">Trace an interest group</button>
+      <button type="button" id="again">Replay the story</button>
+    </div>
+    <div class="stage">
+      <canvas id="scene" role="img" aria-label="Two seated figures made of dots face each other across a table, with a world map centred on the United States behind them. Straight lines connect interest groups on the left to the government agencies they lobbied on the right. Thicker lines mean more money."></canvas>
+      <div id="tip" hidden></div>
+    </div>
+    <p id="status" aria-live="polite"></p>
+    <div class="legend">
+      <div><h3>Interest groups</h3><ul id="left"></ul></div>
+      <div><h3>Government agencies</h3><ul id="right"></ul></div>
+    </div>
+    <p class="meta">Each dot on the left is one interest group. Each dot on the right is one contact with an agency. A line joins the two, and a thicker line means more money. Tap a figure to break it apart, then tap a dot to trace its connections. Tap a highlighted country to see one agreement.</p>
+  </div>
+  <noscript><p>This figure needs JavaScript.</p></noscript>
+</main>
+</body>
+</html>
